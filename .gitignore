@@ -1,0 +1,21 @@
+# Flutter and Dart generated output
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/build/
+**/coverage/
+**/.pub-cache/
+**/.pub/
+
+# Local machine and IDE files
+**/local.properties
+**/*.iml
+**/.idea/
+**/.DS_Store
+.vscode/
+
+# Signing keys and local secrets
+**/key.properties
+**/*.jks
+**/*.keystore
+**/.env
+**/.env.*
